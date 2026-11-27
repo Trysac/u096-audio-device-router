@@ -1,7 +1,6 @@
 # audio-device-router
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-audio-device-router)](https://pypi.org/project/trysac-audio-device-router/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-audio-device-router)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u096-audio-device-router/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u096-audio-device-router/actions/workflows/ci.yml)
 
 Policy layer that classifies audio devices, resolves capture and playback roles to devices with sticky choices, and reports hot-plug changes
@@ -20,10 +19,12 @@ render (playback) endpoint.
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-audio-device-router
+pip install "git+https://github.com/Trysac/u096-audio-device-router"
 # or
-uv add trysac-audio-device-router
+uv add "git+https://github.com/Trysac/u096-audio-device-router"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
