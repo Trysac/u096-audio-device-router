@@ -5,6 +5,8 @@
 
 Policy layer that classifies audio devices, resolves capture and playback roles to devices with sticky choices, and reports hot-plug changes
 
+No device enumeration is included: `FakeBackend` is for tests, and a real one needs your own backend (see the WASAPI extension point).
+
 ## Problem
 
 Real-time audio apps on Windows must pick the right devices for system loopback capture, the
